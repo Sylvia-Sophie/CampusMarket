@@ -109,7 +109,9 @@ public class DetailActivity extends AppCompatActivity {
             }
         });
 
-        // 自己的商品：显示编辑 + 上下架按钮
+        // 自己的商品：不显示“联系卖家”和“自己的商品”，只留“编辑商品”和“下架该商品”
+        btnContact.setVisibility(isMine ? android.view.View.GONE : android.view.View.VISIBLE);
+        btnAddCart.setVisibility(isMine ? android.view.View.GONE : android.view.View.VISIBLE);
         btnEdit.setVisibility(isMine ? android.view.View.VISIBLE : android.view.View.GONE);
         llOwnerActions.setVisibility(isMine ? android.view.View.VISIBLE : android.view.View.GONE);
         if (isMine) {
