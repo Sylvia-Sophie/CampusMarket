@@ -87,7 +87,7 @@
         android:orientation="horizontal"
         android:paddingVertical="18dp">
 
-        <!-- 他人商品（首页只展示别人的商品，自己的在“我的”页） -->
+        <!-- 全部商品（首页只展示别人的商品，自己的在“我的”页） -->
         <LinearLayout
             android:id="@+id/stat_all"
             android:layout_width="0dp"
@@ -109,7 +109,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
-                android:text="他人商品"
+                android:text="全部商品"
                 android:textColor="#999999"
                 android:textSize="11sp" />
         </LinearLayout>
@@ -141,7 +141,7 @@
                 android:textSize="11sp" />
         </LinearLayout>
 
-        <!-- 已下架 -->
+        <!-- 已下架（点击筛选列表中已下架的商品） -->
         <LinearLayout
             android:id="@+id/stat_off"
             android:layout_width="0dp"
@@ -163,7 +163,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
-                android:text="他人下架"
+                android:text="已下架"
                 android:textColor="#999999"
                 android:textSize="11sp" />
         </LinearLayout>
